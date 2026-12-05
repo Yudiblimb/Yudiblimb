@@ -1,4 +1,3 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Yudiblimb&fontSize=50&animation=fadeIn)
 
 ![Digitando](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7A5&width=600&lines=%24+whoami;Ciencia+da+Computacao+%40+IFCE;Vim+%2B+Linux+%2B+Windows;hello%2C+world!)
 
@@ -8,7 +7,7 @@ nome: Yudi
 curso: Ciência da Computação @ IFCE
 editor: Vim
 sistema: Linux + Windows (dual boot)
-interesses: [PDI, Criptografia, Web, Linux]
+interesses: [Web, Criptografia, PDI, Linux]
 objetivo: Transformar o que estudo em projetos úteis
 ```
 
