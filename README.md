@@ -1,16 +1,25 @@
-## Hi there 👋
+```text
+yudi@github:~$ neofetch
 
-<!--
-**Yudiblimb/Yudiblimb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  +------------------+    yudi@Yudiblimb
+  |  >_              |    ----------------------------------
+  |                  |    OS:         Linux + Windows (dual boot)
+  |   hello, world   |    Editor:     Vim
+  |                  |    Curso:      Ciência da Computação @ IFCE
+  +------------------+    Linguagens: C, Python, JavaScript, PHP
+        _|    |_          Banco:      SQL
+       |________|         Tools:      Git
+                          Interesses: PDI, Criptografia, Web, Linux
 
-Here are some ideas to get you started:
+yudi@github:~$ cat objetivo.txt
+Fortalecer minha base em computação e transformar
+o que estudo em projetos úteis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+yudi@github:~$ ./contato.sh
+Email:  yudipro859@gmail.com
+GitHub: Yudiblimb
+
+yudi@github:~$ █
+```
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Yudiblimb&show_icons=true&theme=chartreuse-dark&hide_border=true)
